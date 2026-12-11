@@ -21,7 +21,6 @@ packaging
 sphinx-last-updated-by-git
 
 # Vale dependencies
-rst2html
 vale
 
 # awspub-specific: needed for autodoc / autodoc_pydantic
